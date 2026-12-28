@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/ahilya-adsule/DSA/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/ahilya-adsule/DSA/tree/master/0013-roman-to-integer) |
+| [0049-group-anagrams](https://github.com/ahilya-adsule/DSA/tree/master/0049-group-anagrams) |
 | [0202-happy-number](https://github.com/ahilya-adsule/DSA/tree/master/0202-happy-number) |
 | [0242-valid-anagram](https://github.com/ahilya-adsule/DSA/tree/master/0242-valid-anagram) |
 | [0387-first-unique-character-in-a-string](https://github.com/ahilya-adsule/DSA/tree/master/0387-first-unique-character-in-a-string) |
@@ -51,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/ahilya-adsule/DSA/tree/master/0020-valid-parentheses) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ahilya-adsule/DSA/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0043-multiply-strings](https://github.com/ahilya-adsule/DSA/tree/master/0043-multiply-strings) |
+| [0049-group-anagrams](https://github.com/ahilya-adsule/DSA/tree/master/0049-group-anagrams) |
 | [0125-valid-palindrome](https://github.com/ahilya-adsule/DSA/tree/master/0125-valid-palindrome) |
 | [0168-excel-sheet-column-title](https://github.com/ahilya-adsule/DSA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/ahilya-adsule/DSA/tree/master/0171-excel-sheet-column-number) |
@@ -131,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/ahilya-adsule/DSA/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ahilya-adsule/DSA/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/ahilya-adsule/DSA/tree/master/0035-search-insert-position) |
+| [0049-group-anagrams](https://github.com/ahilya-adsule/DSA/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/ahilya-adsule/DSA/tree/master/0066-plus-one) |
 | [0078-subsets](https://github.com/ahilya-adsule/DSA/tree/master/0078-subsets) |
 | [0283-move-zeroes](https://github.com/ahilya-adsule/DSA/tree/master/0283-move-zeroes) |
@@ -183,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/ahilya-adsule/DSA/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/ahilya-adsule/DSA/tree/master/0242-valid-anagram) |
 | [0658-find-k-closest-elements](https://github.com/ahilya-adsule/DSA/tree/master/0658-find-k-closest-elements) |
 | [2974-minimum-number-game](https://github.com/ahilya-adsule/DSA/tree/master/2974-minimum-number-game) |
