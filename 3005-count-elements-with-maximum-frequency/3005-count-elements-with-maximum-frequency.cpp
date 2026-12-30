@@ -4,10 +4,8 @@ public:
         unordered_map<int,int>mp;
         int mxi=INT_MIN;
         int cnt=0;
-        for(int i=0; i<nums.size();i++){
-            mp[nums[i]]++;
-
-            
+        for(int x: nums){
+            mp[x]++;
         }
         for(auto x: mp){
             if(x.second>mxi){
